@@ -1,0 +1,40 @@
+name: sunspot-ai-portal
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - cudatoolkit=11.8
+  - pytorch=2.0.1
+  - torchvision=0.15.2
+  - torchaudio=2.0.2
+  - pytorch-cuda=11.8
+  - sunpy
+  - numpy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - xgboost
+  - pip:
+    - -r requirements.txt
+    - timm
+    - efficientnet-pytorch
+    - fastapi
+    - uvicorn
+    - weasyprint
+    - pydantic
+    - pytest
+    - aiofiles
+    - python-multipart
+    - Pillow
+    - opencv-python-headless
+    - python-dotenv
+    - pyyaml
+    - sqlalchemy
+    - alembic
+    - requests
+    - seaborn
+    - tqdm

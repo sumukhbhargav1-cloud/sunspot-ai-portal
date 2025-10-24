@@ -1,0 +1,82 @@
+{
+  "timestamp": "2025-10-22T20:12:21.230991",
+  "regression_metrics": {
+    "ResNet50": {
+      "r2_score": 0.9663580865982596,
+      "mae": 22.42085758590989,
+      "rmse": 27.738557643513534,
+      "max_error": 82.20406402732488,
+      "error_std": 27.59954605623942
+    },
+    "EfficientNet": {
+      "r2_score": 0.9529900459010087,
+      "mae": 25.584910879370295,
+      "rmse": 32.789775563597004,
+      "max_error": 79.97592110675953,
+      "error_std": 32.74127228561895
+    },
+    "Ensemble": {
+      "r2_score": 0.9742049435065062,
+      "mae": 19.097638550824616,
+      "rmse": 24.28911953358801,
+      "max_error": 70.95705644579311,
+      "error_std": 24.250044077104498
+    }
+  },
+  "classification_metrics": {
+    "ResNet50": {
+      "accuracy": 0.97,
+      "precision": 0.9706037544393709,
+      "recall": 0.97,
+      "f1_score": 0.970180978051598,
+      "confusion_matrix": [
+        [
+          72,
+          2
+        ],
+        [
+          1,
+          25
+        ]
+      ]
+    },
+    "EfficientNet": {
+      "accuracy": 0.92,
+      "precision": 0.9227380952380954,
+      "recall": 0.92,
+      "f1_score": 0.920933536276002,
+      "confusion_matrix": [
+        [
+          69,
+          5
+        ],
+        [
+          3,
+          23
+        ]
+      ]
+    },
+    "Ensemble": {
+      "accuracy": 0.96,
+      "precision": 0.9618650793650795,
+      "recall": 0.96,
+      "f1_score": 0.960466768138001,
+      "confusion_matrix": [
+        [
+          71,
+          3
+        ],
+        [
+          1,
+          25
+        ]
+      ]
+    }
+  },
+  "dataset_info": {
+    "regression_samples": 100,
+    "classification_samples": 100,
+    "magnetic_field_range": "141.5 - 794.1 Gauss",
+    "activity_distribution": "Low: 74, High: 26"
+  }
+}

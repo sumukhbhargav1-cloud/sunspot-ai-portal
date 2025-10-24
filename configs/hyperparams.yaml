@@ -1,0 +1,48 @@
+data:
+  image_size: 224
+  batch_size: 32
+  validation_split: 0.2
+  test_split: 0.1
+  random_seed: 42
+
+regression:
+  architectures:
+    - resnet50
+    - vgg19
+    - efficientnetb0
+  epochs: 50
+  batch_size: 16
+  learning_rate: 1e-4
+  early_stopping_patience: 10
+  optimizer: AdamW
+  scheduler: ReduceLROnPlateau
+  scheduler_params:
+    patience: 5
+    factor: 0.5
+
+classification:
+  architectures:
+    - resnet50
+    - vgg19
+    - efficientnetb0
+  epochs: 50
+  batch_size: 16
+  learning_rate: 1e-4
+  early_stopping_patience: 10
+  optimizer: AdamW
+  scheduler: ReduceLROnPlateau
+
+ensemble:
+  xgboost:
+    n_estimators: 100
+    max_depth: 6
+    learning_rate: 0.1
+  random_forest:
+    n_estimators: 100
+    max_depth: 10
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  workers: 4
+  log_level: "info"
